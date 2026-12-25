@@ -1,63 +1,63 @@
 #EXTM3U
-#EXTINF:-1 ,湖南卫视
+#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视",湖南卫视
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001242/index.m3u8?
-#EXTINF:-1 ,CCTV1
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视",CCTV1
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001243/index.m3u8?
-#EXTINF:-1 ,江苏卫视
+#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视",江苏卫视
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001244/index.m3u8?
-#EXTINF:-1 ,湖南电视剧
+#EXTINF:-1 tvg-id="1318" tvg-name="湖南电视剧" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/HUNANTV4/HUNANTV4_140x140.png" group-title="地方",湖南电视剧
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001245/index.m3u8?
-#EXTINF:-1 ,湖南电影
+#EXTINF:-1 tvg-id="1320" tvg-name="湖南电影" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/HUNANTV6/HUNANTV6_140x140.png" group-title="地方",湖南电影
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001246/index.m3u8?
-#EXTINF:-1 ,金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png" group-title="数字付费",金鹰卡通
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001247/index.m3u8?
-#EXTINF:-1 ,湖南娱乐
+#EXTINF:-1 tvg-id="1317" tvg-name="湖南娱乐" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/HUNANTV3/HUNANTV3_140x140.png" group-title="地方",湖南娱乐
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001248/index.m3u8?
-#EXTINF:-1 ,湖南都市
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",湖南都市
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001249/index.m3u8?
-#EXTINF:-1 ,浙江卫视
+#EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视",浙江卫视
 http://39.134.13.35:6610/180000001001/00000001000000000007000000001250/index.m3u8?
-#EXTINF:-1 ,湖南公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",湖南公共
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047425/index.m3u8?
-#EXTINF:-1 ,湖南国际
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",湖南国际
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047426/index.m3u8?
-#EXTINF:-1 ,长沙新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",长沙新闻
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047429/index.m3u8?
-#EXTINF:-1 ,长沙政法
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",长沙政法
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047430/index.m3u8?
-#EXTINF:-1 ,CCTV2
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV2
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047431/index.m3u8?
-#EXTINF:-1 ,CCTV3
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视",CCTV3
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047432/index.m3u8?
-#EXTINF:-1 ,CCTV4
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视",CCTV4
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047433/index.m3u8?
-#EXTINF:-1 ,CCTV5
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="央视",CCTV5
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047434/index.m3u8?
-#EXTINF:-1 ,CCTV6
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视",CCTV6
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047435/index.m3u8?
-#EXTINF:-1 ,CCTV7
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视",CCTV7
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047436/index.m3u8?
-#EXTINF:-1 ,CCTV8
+#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视",CCTV8
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047437/index.m3u8?
-#EXTINF:-1 ,CCTV9
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视",CCTV9
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047438/index.m3u8?
-#EXTINF:-1 ,CCTV10
+#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视",CCTV10
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047439/index.m3u8?
-#EXTINF:-1 ,CCTV12
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视",CCTV12
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047440/index.m3u8?
-#EXTINF:-1 ,CCTV14
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视",CCTV14
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047441/index.m3u8?
-#EXTINF:-1 ,CCTV5+
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视",CCTV5+
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047442/index.m3u8?
-#EXTINF:-1 ,北京卫视
+#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视",北京卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047443/index.m3u8?
-#EXTINF:-1 ,天津卫视
+#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视",天津卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047444/index.m3u8?
-#EXTINF:-1 ,东方卫视
+#EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视",东方卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047445/index.m3u8?
-#EXTINF:-1 ,深圳卫视
+#EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视",深圳卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047446/index.m3u8?
-#EXTINF:-1 ,湖北卫视
+#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视",湖北卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047447/index.m3u8?
-#EXTINF:-1 ,山东卫视
+#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视",山东卫视
 http://39.134.13.35:6610/180000001001/00000001000000000008000000047448/index.m3u8?
